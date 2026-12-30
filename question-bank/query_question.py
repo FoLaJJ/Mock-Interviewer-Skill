@@ -22,15 +22,18 @@ def load_bank():
 
 
 def search(query="", *, question_id=None, kind=None, tag=None, limit=5, include_code=False):
+    if limit <= 0:
+        raise ValueError("limit must be a positive integer")
     bank = load_bank()
     query_text = normalize(query)
+    tag_text = normalize(tag)
     results = []
     for item in bank["items"]:
         if question_id is not None and str(item.get("id")) != str(question_id):
             continue
         if kind and item.get("type") != kind:
             continue
-        if tag and tag not in item.get("tags", []):
+        if tag_text and not any(tag_text == normalize(item_tag) for item_tag in item.get("tags", [])):
             continue
         haystack_raw = " ".join(
             [
@@ -91,6 +94,8 @@ def main():
     parser.add_argument("--limit", type=int, default=5)
     parser.add_argument("--include-code", action="store_true")
     args = parser.parse_args()
+    if args.limit <= 0:
+        parser.error("--limit must be a positive integer")
     print(json.dumps(search(args.query, question_id=args.id, kind=args.type, tag=args.tag, limit=args.limit, include_code=args.include_code), ensure_ascii=False, indent=2))
 
 

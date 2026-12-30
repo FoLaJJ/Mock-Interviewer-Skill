@@ -32,6 +32,8 @@
 
 ### 五种练习方式
 
+> **先选你要做什么，再选答案展示到什么程度。**“练习方式”和“输出格式”是两个独立维度：例如，你可以做“答题训练 + 问题与回答大纲”，也可以做“真实模拟面试 + 仅列问题”。
+
 | 练习方式 | 适合场景 |
 | --- | --- |
 | **简历体检** | 找出最容易被追问的经历，指出需要准备的证据、边界和高信号问题。 |
@@ -125,6 +127,8 @@ The default language follows your latest message. Say “用中文面试”, “
 | **Live interview** | Take one question per turn with adaptive follow-ups and a final debrief. |
 
 ### Four output formats
+
+> **Practice mode and output format are independent choices.** The mode defines the activity; the format defines how much answer guidance is shown. For example, you can combine answer coaching with an outline, or run a live interview with questions only.
 
 | Output format | What you receive |
 | --- | --- |
