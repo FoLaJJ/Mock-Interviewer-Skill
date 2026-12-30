@@ -75,6 +75,11 @@ def search(query="", *, question_id=None, kind=None, tag=None, limit=5, include_
             "weight": item.get("weight"),
             "prompt": item.get("prompt"),
             "oral_answer": item.get("oral_answer"),
+            "answer_levels": item.get("answer_levels", []),
+            "follow_up_questions": item.get("follow_up_questions", []),
+            "industry_extensions": item.get("industry_extensions", []),
+            "common_traps": item.get("common_traps", []),
+            "difficulty_ladder": item.get("difficulty_ladder"),
             "has_python_reference": bool(item.get("python_reference")),
             "has_cpp_reference": bool(item.get("cpp_reference")),
         }

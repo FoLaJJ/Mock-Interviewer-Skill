@@ -2,7 +2,7 @@
 
 **把简历上的一句话，练到经得起下一问。**
 
-面向 AI、机器学习、算法和软件工程岗位的高压模拟面试 Skill。它会根据你的简历、项目经历、目标岗位和回答表现提问，持续追问证据、个人贡献、技术细节和工程边界。
+面向 AI、机器学习、算法和软件工程岗位的高压模拟面试 Skill。它会从你的简历、项目经历和目标岗位出发，结合行业真实约束设计问题，再根据你的回答动态追问证据、个人贡献、技术细节和工程边界。题库用于面试官校准，不会把具体项目面试变成固定题单。
 
 ![Mock Interviewer 技能流程图](mock-interviewer-workflow.optimized.png)
 
@@ -55,7 +55,7 @@
 
 ### 面试会怎样进行
 
-面试官会先理解你的材料和目标岗位；如果缺少关键背景，只会补问必要信息。之后会优先从你的真实经历出发，追问：
+面试官会先理解你的材料和目标岗位；如果缺少关键背景，只会补问必要信息。问题会结合简历里的具体项目、指标、技术链路和行业约束生成，题库只提供专业校准，不作为固定问题清单。之后会优先从你的真实经历出发，追问：
 
 - 你本人具体负责了什么，和团队其他人的边界在哪里；
 - 指标的基线、测量方法、实验条件和线上验证；
@@ -63,9 +63,9 @@
 - 系统、模型或算法在异常输入、流量变化和资源受限时如何工作；
 - 你是否能区分事实、假设和暂时不知道的部分。
 
-默认以口述和思路表达为主，不要求现场编译、运行或提交代码。只有你明确要求实现，或者面试形式确实需要时，才进入代码细节。
+默认以口述和思路表达为主，不要求现场编译、运行或提交代码。只有你明确要求实现，或者面试形式确实需要时，才进入代码细节。项目题和工程题会围绕你的经历与岗位重写；固定参考答案只帮助面试官核对技术深度，不会照着模板逐题问。
 
-你可以随时说“给我一个提示”“跳过这题”“换一个方向”“降低追问强度”“切换英文”“暂停”或“提前复盘”。
+你可以随时说“给我一个提示”“跳过这题”“换一个方向”“降低追问强度”“只继续提问”“不点评”“切换英文”“暂停”或“提前复盘”。
 
 ### 覆盖的练习内容
 
@@ -74,9 +74,11 @@
 - **AI 工程改编题**：RAG、Agent、工具调用、推理服务、动态批处理、评测、限流、缓存和生产故障。
 - **简历驱动追问**：项目深挖、春秋笔法识别、交叉面问题、系统设计和工程判断。
 
+题库共 142 道，包含算法、机器学习/深度学习和 AI 工程题。Python 参考答案覆盖 142 道，C++ 参考答案覆盖 43 道，其余题目没有维护 C++ 参考实现；这些代码只作为可选参考，面试默认口述，不要求任何语言的代码实现。
+
 ### 面试结束会得到什么
 
-复盘会给出每个已覆盖维度的分数、具体证据、覆盖率和置信度，并指出最强信号、最大风险和下一步训练建议。主要维度包括：技术正确性与原理、推理结构与表达、复杂度与边界意识、个人贡献与证据、方案权衡、工程判断、诚实性与学习能力。
+复盘时可以选择只听建议、简短反馈或完整评分。完整复盘会给出每个已覆盖维度的分数、具体证据、覆盖率和置信度，并指出最强信号、最大风险和下一步训练建议。主要维度包括：技术正确性与原理、推理结构与表达、复杂度与边界意识、个人贡献与证据、方案权衡、工程判断、诚实性与学习能力。
 
 没有被考察的维度会标记为“未覆盖”，不会被猜测成零分。口述题不会因为没有写代码而扣分。
 
@@ -141,7 +143,7 @@ The practice mode controls how you train; the output format controls how much an
 
 ### How the interview works
 
-The interviewer first understands your material and target role, asking only for missing context when necessary. It then starts from your actual experience and probes:
+The interviewer first understands your material and target role, asking only for missing context when necessary. Questions are derived from your specific projects, metrics, technical decisions, and real industry constraints. Reference questions calibrate technical depth; they are not a fixed script. It then starts from your actual experience and probes:
 
 - what you personally owned and where the team boundary was;
 - the baseline, measurement method, experimental conditions, and online validation behind a metric;
@@ -149,9 +151,9 @@ The interviewer first understands your material and target role, asking only for
 - how a model, system, or algorithm behaves under bad inputs, changing traffic, and resource limits;
 - whether you can separate facts, assumptions, and unknowns.
 
-The default interview is oral and reasoning-first. You are not required to compile, run, or submit code. Coding details appear only when you request implementation or the interview format requires them.
+The default interview is oral and reasoning-first. You are not required to compile, run, or submit code. Coding details appear only when you request implementation or the interview format requires them. Project and engineering questions are rewritten around your experience and role; reference answers calibrate the interviewer rather than dictate a script.
 
-You can say “give me a hint”, “skip this question”, “change the topic”, “reduce the follow-up pressure”, “switch to Chinese”, “pause”, or “debrief now” at any time.
+You can say “give me a hint”, “skip this question”, “change the topic”, “reduce the follow-up pressure”, “only ask the next question”, “no commentary”, “switch to Chinese”, “pause”, or “debrief now” at any time.
 
 ### Practice coverage
 
@@ -160,9 +162,11 @@ You can say “give me a hint”, “skip this question”, “change the topic�
 - **AI engineering adaptations**: RAG, agents, tool calling, inference services, dynamic batching, evaluation, rate limiting, caching, and production failures.
 - **Resume-driven follow-ups**: project deep dives, inflated wording checks, cross-functional interviews, system design, and engineering judgment.
 
+The bank contains 142 algorithm, machine-learning/deep-learning, and AI-engineering questions. Python references cover all 142 questions; C++ references cover 43, while the remaining questions have no maintained C++ implementation. Code is optional reference material, and interviews are oral by default.
+
 ### What the debrief includes
 
-The debrief gives a score for each assessed dimension, the evidence behind it, coverage, and confidence. It highlights your strongest signal, largest risk, and next practice steps. Dimensions include technical correctness and principles, reasoning and communication, complexity and boundaries, ownership and evidence, trade-offs, engineering judgment, and honesty or learning ability.
+You can ask for suggestions only, brief feedback, or a full scored debrief. A full debrief gives a score for each assessed dimension, the evidence behind it, coverage, and confidence. It highlights your strongest signal, largest risk, and next practice steps. Dimensions include technical correctness and principles, reasoning and communication, complexity and boundaries, ownership and evidence, trade-offs, engineering judgment, and honesty or learning ability.
 
 Untested dimensions are marked as not assessed rather than guessed as zero. Oral answers are not penalized for missing code.
 
