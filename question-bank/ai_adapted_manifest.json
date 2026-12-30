@@ -1,0 +1,251 @@
+{
+  "name": "ai-adapted",
+  "selection": {
+    "weight_range": [
+      1,
+      5
+    ]
+  },
+  "items": [
+    {
+      "id": "ai-rag-retrieval",
+      "title": "RAG 召回与重排候选集",
+      "slug": "rag",
+      "tags": [
+        "ai",
+        "rag",
+        "retrieval"
+      ],
+      "weight": 5,
+      "focus": "在 token 预算下从候选文档选择上下文。",
+      "python": "ai_adapted_solutions.py::rag_context",
+      "cpp": "ai_adapted_solutions.cpp::rag_context",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-context-budget",
+      "title": "上下文预算分配",
+      "slug": "context_budget",
+      "tags": [
+        "ai",
+        "llm",
+        "context"
+      ],
+      "weight": 4,
+      "focus": "在系统提示、历史消息、检索片段和用户问题之间分配 token 预算。",
+      "python": "ai_adapted_solutions.py::allocate_context_budget",
+      "cpp": "ai_adapted_solutions.cpp::allocate_context_budget",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-tool-retry",
+      "title": "工具调用重试与幂等",
+      "slug": "tool_retry",
+      "tags": [
+        "ai",
+        "agent",
+        "reliability"
+      ],
+      "weight": 4,
+      "focus": "设计带退避、幂等键和最大重试次数的工具调用。",
+      "python": "ai_adapted_solutions.py::retry_policy",
+      "cpp": "ai_adapted_solutions.cpp::retry_policy",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-semantic-cache",
+      "title": "语义缓存",
+      "slug": "semantic_cache",
+      "tags": [
+        "ai",
+        "cache",
+        "rag"
+      ],
+      "weight": 3,
+      "focus": "用向量相似度和 TTL 判断是否复用旧答案。",
+      "python": "ai_adapted_solutions.py::cosine_similarity",
+      "cpp": "ai_adapted_solutions.cpp::cosine_similarity",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-stream-backpressure",
+      "title": "流式输出与背压",
+      "slug": "stream_backpressure",
+      "tags": [
+        "ai",
+        "serving",
+        "concurrency"
+      ],
+      "weight": 3,
+      "focus": "模拟生产者消费者队列，处理慢客户端和取消。",
+      "python": "ai_adapted_solutions.py::bounded_queue_admit",
+      "cpp": "ai_adapted_solutions.cpp::bounded_queue_admit",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-kv-memory",
+      "title": "KV Cache 显存估算",
+      "slug": "kv_memory",
+      "tags": [
+        "ai",
+        "inference",
+        "memory"
+      ],
+      "weight": 5,
+      "focus": "根据模型结构估算单请求 KV Cache，比较 MQA/GQA。",
+      "python": "ai_adapted_solutions.py::kv_cache_bytes",
+      "cpp": "ai_adapted_solutions.cpp::kv_cache_bytes",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-batch-scheduler",
+      "title": "动态批处理调度",
+      "slug": "batch_scheduler",
+      "tags": [
+        "ai",
+        "inference",
+        "scheduling"
+      ],
+      "weight": 4,
+      "focus": "按到达时间和 token 长度组成 batch，平衡吞吐与 SLO。",
+      "python": "ai_adapted_solutions.py::make_batch",
+      "cpp": "ai_adapted_solutions.cpp::make_batch",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-eval-split",
+      "title": "生成式评测集切分",
+      "slug": "eval_split",
+      "tags": [
+        "ai",
+        "evaluation",
+        "data"
+      ],
+      "weight": 3,
+      "focus": "按用户、时间和模板去重，避免评测泄漏。",
+      "python": "ai_adapted_solutions.py::split_by_user_time",
+      "cpp": "ai_adapted_solutions.cpp::split_by_user_time",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-hallucination-gate",
+      "title": "引用覆盖率与答案闸门",
+      "slug": "hallucination_gate",
+      "tags": [
+        "ai",
+        "rag",
+        "evaluation"
+      ],
+      "weight": 3,
+      "focus": "根据引用覆盖、检索分数和答案风险决定回答、澄清或拒答。",
+      "python": "ai_adapted_solutions.py::answer_gate",
+      "cpp": "ai_adapted_solutions.cpp::answer_gate",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-model-fallback",
+      "title": "多模型故障回退",
+      "slug": "model_fallback",
+      "tags": [
+        "ai",
+        "serving",
+        "reliability"
+      ],
+      "weight": 4,
+      "focus": "按错误类型、剩余预算和模型能力选择回退。",
+      "python": "ai_adapted_solutions.py::select_fallback",
+      "cpp": "ai_adapted_solutions.cpp::select_fallback",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-prompt-injection",
+      "title": "Prompt Injection 规则检测",
+      "slug": "prompt_injection",
+      "tags": [
+        "ai",
+        "security",
+        "agent"
+      ],
+      "weight": 3,
+      "focus": "识别工具参数和检索内容中的指令，设置权限边界。",
+      "python": "ai_adapted_solutions.py::has_injection_signal",
+      "cpp": "ai_adapted_solutions.cpp::has_injection_signal",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-token-truncation",
+      "title": "长会话状态压缩",
+      "slug": "session_compression",
+      "tags": [
+        "ai",
+        "agent",
+        "memory"
+      ],
+      "weight": 4,
+      "focus": "按重要性和时间压缩消息，同时保留任务状态。",
+      "python": "ai_adapted_solutions.py::compress_messages",
+      "cpp": "ai_adapted_solutions.cpp::compress_messages",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": "ai-embedding-search",
+      "title": "余弦相似度 Top-K",
+      "slug": "embedding_search",
+      "tags": [
+        "ai",
+        "retrieval",
+        "vector"
+      ],
+      "weight": 4,
+      "focus": "实现批量向量相似度搜索，处理归一化、空向量和 top-k。",
+      "python": "ai_adapted_solutions.py::top_k_cosine",
+      "cpp": "ai_adapted_solutions.cpp::top_k_cosine",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-rate-limit",
+      "title": "按租户限流",
+      "slug": "rate_limit",
+      "tags": [
+        "ai",
+        "production",
+        "concurrency"
+      ],
+      "weight": 3,
+      "focus": "实现令牌桶限流，讨论公平性和时钟。",
+      "python": "ai_adapted_solutions.py::token_bucket_admit",
+      "cpp": "ai_adapted_solutions.cpp::token_bucket_admit",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": "ai-ab-evaluation",
+      "title": "在线 A/B 评测",
+      "slug": "ab_eval",
+      "tags": [
+        "ai",
+        "evaluation",
+        "product"
+      ],
+      "weight": 2,
+      "focus": "设计随机分流、指标采集和用户重复曝光处理。",
+      "python": "ai_adapted_solutions.py::assign_variant",
+      "cpp": "ai_adapted_solutions.cpp::assign_variant",
+      "python_covered": true,
+      "cpp_covered": false
+    }
+  ]
+}

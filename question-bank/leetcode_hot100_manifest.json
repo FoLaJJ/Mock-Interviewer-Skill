@@ -1,0 +1,1914 @@
+{
+  "name": "leetcode-hot100",
+  "language": "zh-CN",
+  "selection": {
+    "weight_range": [
+      1,
+      5
+    ],
+    "coverage_required": true,
+    "source": "LeetCode China HOT 100 public list, slug 2cktkvj"
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "两数之和",
+      "slug": "two_sum",
+      "difficulty": "Easy",
+      "category": "hash_map",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "hash_map"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "two_sum",
+      "leetcode_slug": "two-sum",
+      "cpp_solution_key": "two_sum",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 2,
+      "title": "两数相加",
+      "slug": "add_two_numbers",
+      "difficulty": "Medium",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "add_two_numbers",
+      "leetcode_slug": "add-two-numbers",
+      "cpp_solution_key": "add_two_numbers",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 3,
+      "title": "无重复字符的最长子串",
+      "slug": "longest_substring",
+      "difficulty": "Medium",
+      "category": "sliding_window",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "sliding_window"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "longest_substring",
+      "leetcode_slug": "longest-substring-without-repeating-characters",
+      "cpp_solution_key": "longest_substring",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 4,
+      "title": "寻找两个正序数组的中位数",
+      "slug": "median_two_arrays",
+      "difficulty": "Hard",
+      "category": "binary_search",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "binary_search"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "median_two_arrays",
+      "leetcode_slug": "median-of-two-sorted-arrays",
+      "cpp_solution_key": "median_two_arrays",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 5,
+      "title": "最长回文子串",
+      "slug": "longest_palindrome",
+      "difficulty": "Medium",
+      "category": "string",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "string"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "longest_palindrome",
+      "leetcode_slug": "longest-palindromic-substring",
+      "cpp_solution_key": "longest_palindrome",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 10,
+      "title": "正则表达式匹配",
+      "slug": "regex_match",
+      "difficulty": "Hard",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "regex_match",
+      "leetcode_slug": "regular-expression-matching",
+      "cpp_solution_key": "regex_match",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 11,
+      "title": "盛最多水的容器",
+      "slug": "container_water",
+      "difficulty": "Medium",
+      "category": "two_pointers",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "two_pointers"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "container_water",
+      "leetcode_slug": "container-with-most-water",
+      "cpp_solution_key": "container_water",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 15,
+      "title": "三数之和",
+      "slug": "three_sum",
+      "difficulty": "Medium",
+      "category": "two_pointers",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "two_pointers"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "three_sum",
+      "leetcode_slug": "3sum",
+      "cpp_solution_key": "three_sum",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 17,
+      "title": "电话号码的字母组合",
+      "slug": "phone_combinations",
+      "difficulty": "Medium",
+      "category": "backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "backtracking"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "phone_combinations",
+      "leetcode_slug": "letter-combinations-of-a-phone-number",
+      "cpp_solution_key": "phone_combinations",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 19,
+      "title": "删除链表的倒数第 N 个结点",
+      "slug": "remove_nth_node",
+      "difficulty": "Medium",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "remove_nth_node",
+      "leetcode_slug": "remove-nth-node-from-end-of-list",
+      "cpp_solution_key": "remove_nth_node",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 20,
+      "title": "有效的括号",
+      "slug": "valid_parentheses",
+      "difficulty": "Easy",
+      "category": "stack",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "stack"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "valid_parentheses",
+      "leetcode_slug": "valid-parentheses",
+      "cpp_solution_key": "valid_parentheses",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 21,
+      "title": "合并两个有序链表",
+      "slug": "merge_two_lists",
+      "difficulty": "Easy",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "merge_two_lists",
+      "leetcode_slug": "merge-two-sorted-lists",
+      "cpp_solution_key": "merge_two_lists",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 22,
+      "title": "括号生成",
+      "slug": "generate_parentheses",
+      "difficulty": "Medium",
+      "category": "backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "backtracking"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "generate_parentheses",
+      "leetcode_slug": "generate-parentheses",
+      "cpp_solution_key": "generate_parentheses",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 23,
+      "title": "合并 K 个升序链表",
+      "slug": "merge_k_lists",
+      "difficulty": "Hard",
+      "category": "heap_linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "heap_linked_list"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "merge_k_lists",
+      "leetcode_slug": "merge-k-sorted-lists",
+      "cpp_solution_key": "merge_k_lists",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 31,
+      "title": "下一个排列",
+      "slug": "next_permutation",
+      "difficulty": "Medium",
+      "category": "array",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "array"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "next_permutation",
+      "leetcode_slug": "next-permutation",
+      "cpp_solution_key": "next_permutation",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 32,
+      "title": "最长有效括号",
+      "slug": "longest_valid_parentheses",
+      "difficulty": "Hard",
+      "category": "stack_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "stack_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "longest_valid_parentheses",
+      "leetcode_slug": "longest-valid-parentheses",
+      "cpp_solution_key": "longest_valid_parentheses",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 33,
+      "title": "搜索旋转排序数组",
+      "slug": "search_rotated",
+      "difficulty": "Medium",
+      "category": "binary_search",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "binary_search"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "search_rotated",
+      "leetcode_slug": "search-in-rotated-sorted-array",
+      "cpp_solution_key": "search_rotated",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 34,
+      "title": "在排序数组中查找元素的第一个和最后一个位置",
+      "slug": "search_range",
+      "difficulty": "Medium",
+      "category": "binary_search",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "binary_search"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "search_range",
+      "leetcode_slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "cpp_solution_key": "search_range",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 39,
+      "title": "组合总和",
+      "slug": "combination_sum",
+      "difficulty": "Medium",
+      "category": "backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "backtracking"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "combination_sum",
+      "leetcode_slug": "combination-sum",
+      "cpp_solution_key": "combination_sum",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 42,
+      "title": "接雨水",
+      "slug": "trapping_rain_water",
+      "difficulty": "Hard",
+      "category": "two_pointers",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "two_pointers"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "trapping_rain_water",
+      "leetcode_slug": "trapping-rain-water",
+      "cpp_solution_key": "trapping_rain_water",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 46,
+      "title": "全排列",
+      "slug": "permutations",
+      "difficulty": "Medium",
+      "category": "backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "backtracking"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "permutations",
+      "leetcode_slug": "permutations",
+      "cpp_solution_key": "permutations",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 48,
+      "title": "旋转图像",
+      "slug": "rotate_image",
+      "difficulty": "Medium",
+      "category": "matrix",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "matrix"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "rotate_image",
+      "leetcode_slug": "rotate-image",
+      "cpp_solution_key": "rotate_image",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 49,
+      "title": "字母异位词分组",
+      "slug": "group_anagrams",
+      "difficulty": "Medium",
+      "category": "hash_map",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "hash_map"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "group_anagrams",
+      "leetcode_slug": "group-anagrams",
+      "cpp_solution_key": "group_anagrams",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 53,
+      "title": "最大子数组和",
+      "slug": "max_subarray",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "max_subarray",
+      "leetcode_slug": "maximum-subarray",
+      "cpp_solution_key": "max_subarray",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 55,
+      "title": "跳跃游戏",
+      "slug": "jump_game",
+      "difficulty": "Medium",
+      "category": "greedy",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "greedy"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "jump_game",
+      "leetcode_slug": "jump-game",
+      "cpp_solution_key": "jump_game",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 56,
+      "title": "合并区间",
+      "slug": "merge_intervals",
+      "difficulty": "Medium",
+      "category": "intervals",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "intervals"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "merge_intervals",
+      "leetcode_slug": "merge-intervals",
+      "cpp_solution_key": "merge_intervals",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 62,
+      "title": "不同路径",
+      "slug": "unique_paths",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "unique_paths",
+      "leetcode_slug": "unique-paths",
+      "cpp_solution_key": "unique_paths",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 64,
+      "title": "最小路径和",
+      "slug": "min_path_sum",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "min_path_sum",
+      "leetcode_slug": "minimum-path-sum",
+      "cpp_solution_key": "min_path_sum",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 70,
+      "title": "爬楼梯",
+      "slug": "climb_stairs",
+      "difficulty": "Easy",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "climb_stairs",
+      "leetcode_slug": "climbing-stairs",
+      "cpp_solution_key": "climb_stairs",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 72,
+      "title": "编辑距离",
+      "slug": "edit_distance",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "edit_distance",
+      "leetcode_slug": "edit-distance",
+      "cpp_solution_key": "edit_distance",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 75,
+      "title": "颜色分类",
+      "slug": "sort_colors",
+      "difficulty": "Medium",
+      "category": "two_pointers",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "two_pointers"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "sort_colors",
+      "leetcode_slug": "sort-colors",
+      "cpp_solution_key": "sort_colors",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 76,
+      "title": "最小覆盖子串",
+      "slug": "min_window",
+      "difficulty": "Hard",
+      "category": "sliding_window",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "sliding_window"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "min_window",
+      "leetcode_slug": "minimum-window-substring",
+      "cpp_solution_key": "min_window",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 78,
+      "title": "子集",
+      "slug": "subsets",
+      "difficulty": "Medium",
+      "category": "backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "backtracking"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "subsets",
+      "leetcode_slug": "subsets",
+      "cpp_solution_key": "subsets",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 79,
+      "title": "单词搜索",
+      "slug": "word_search",
+      "difficulty": "Medium",
+      "category": "backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "backtracking"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "word_search",
+      "leetcode_slug": "word-search",
+      "cpp_solution_key": "word_search",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 84,
+      "title": "柱状图中最大的矩形",
+      "slug": "largest_rectangle",
+      "difficulty": "Hard",
+      "category": "monotonic_stack",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "monotonic_stack"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "largest_rectangle",
+      "leetcode_slug": "largest-rectangle-in-histogram",
+      "cpp_solution_key": "largest_rectangle",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 85,
+      "title": "最大矩形",
+      "slug": "maximal_rectangle",
+      "difficulty": "Hard",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "maximal_rectangle",
+      "leetcode_slug": "maximal-rectangle",
+      "cpp_solution_key": "maximal_rectangle",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 94,
+      "title": "二叉树的中序遍历",
+      "slug": "inorder_traversal",
+      "difficulty": "Easy",
+      "category": "tree_dfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dfs"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "inorder_traversal",
+      "leetcode_slug": "binary-tree-inorder-traversal",
+      "cpp_solution_key": "inorder_traversal",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 96,
+      "title": "不同的二叉搜索树",
+      "slug": "unique_bst",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "unique_bst",
+      "leetcode_slug": "unique-binary-search-trees",
+      "cpp_solution_key": "unique_bst",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 98,
+      "title": "验证二叉搜索树",
+      "slug": "validate_bst",
+      "difficulty": "Medium",
+      "category": "tree_bst",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_bst"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "validate_bst",
+      "leetcode_slug": "validate-binary-search-tree",
+      "cpp_solution_key": "validate_bst",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 101,
+      "title": "对称二叉树",
+      "slug": "symmetric_tree",
+      "difficulty": "Easy",
+      "category": "tree_dfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dfs"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "symmetric_tree",
+      "leetcode_slug": "symmetric-tree",
+      "cpp_solution_key": "symmetric_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 102,
+      "title": "二叉树的层序遍历",
+      "slug": "level_order",
+      "difficulty": "Medium",
+      "category": "tree_bfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_bfs"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "level_order",
+      "leetcode_slug": "binary-tree-level-order-traversal",
+      "cpp_solution_key": "level_order",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 104,
+      "title": "二叉树的最大深度",
+      "slug": "max_depth",
+      "difficulty": "Easy",
+      "category": "tree_dfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dfs"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "max_depth",
+      "leetcode_slug": "maximum-depth-of-binary-tree",
+      "cpp_solution_key": "max_depth",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 105,
+      "title": "从前序与中序遍历序列构造二叉树",
+      "slug": "build_tree",
+      "difficulty": "Medium",
+      "category": "tree_traversal",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_traversal"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "build_tree",
+      "leetcode_slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "cpp_solution_key": "build_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 114,
+      "title": "二叉树展开为链表",
+      "slug": "flatten_tree",
+      "difficulty": "Medium",
+      "category": "tree_traversal",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_traversal"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "flatten_tree",
+      "leetcode_slug": "flatten-binary-tree-to-linked-list",
+      "cpp_solution_key": "flatten_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 121,
+      "title": "买卖股票的最佳时机",
+      "slug": "max_profit",
+      "difficulty": "Easy",
+      "category": "greedy",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "greedy"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "max_profit",
+      "leetcode_slug": "best-time-to-buy-and-sell-stock",
+      "cpp_solution_key": "max_profit",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 124,
+      "title": "二叉树中的最大路径和",
+      "slug": "max_path_sum",
+      "difficulty": "Hard",
+      "category": "tree_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "max_path_sum",
+      "leetcode_slug": "binary-tree-maximum-path-sum",
+      "cpp_solution_key": "max_path_sum",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 128,
+      "title": "最长连续序列",
+      "slug": "longest_consecutive",
+      "difficulty": "Medium",
+      "category": "hash_set",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "hash_set"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "longest_consecutive",
+      "leetcode_slug": "longest-consecutive-sequence",
+      "cpp_solution_key": "longest_consecutive",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 136,
+      "title": "只出现一次的数字",
+      "slug": "single_number",
+      "difficulty": "Easy",
+      "category": "bit_manipulation",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "bit_manipulation"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "single_number",
+      "leetcode_slug": "single-number",
+      "cpp_solution_key": "single_number",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 139,
+      "title": "单词拆分",
+      "slug": "word_break",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "word_break",
+      "leetcode_slug": "word-break",
+      "cpp_solution_key": "word_break",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 141,
+      "title": "环形链表",
+      "slug": "linked_list_cycle",
+      "difficulty": "Easy",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "linked_list_cycle",
+      "leetcode_slug": "linked-list-cycle",
+      "cpp_solution_key": "linked_list_cycle",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 142,
+      "title": "环形链表 II",
+      "slug": "linked_list_cycle_ii",
+      "difficulty": "Medium",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "linked_list_cycle_ii",
+      "leetcode_slug": "linked-list-cycle-ii",
+      "cpp_solution_key": "linked_list_cycle_ii",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 146,
+      "title": "LRU 缓存",
+      "slug": "lru_cache",
+      "difficulty": "Medium",
+      "category": "design",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "design"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "lru_cache",
+      "leetcode_slug": "lru-cache",
+      "cpp_solution_key": "lru_cache",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 148,
+      "title": "排序链表",
+      "slug": "sort_list",
+      "difficulty": "Medium",
+      "category": "linked_list_sort",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list_sort"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "sort_list",
+      "leetcode_slug": "sort-list",
+      "cpp_solution_key": "sort_list",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 152,
+      "title": "乘积最大子数组",
+      "slug": "max_product_subarray",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "max_product_subarray",
+      "leetcode_slug": "maximum-product-subarray",
+      "cpp_solution_key": "max_product_subarray",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 155,
+      "title": "最小栈",
+      "slug": "min_stack",
+      "difficulty": "Medium",
+      "category": "stack_design",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "stack_design"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "min_stack",
+      "leetcode_slug": "min-stack",
+      "cpp_solution_key": "min_stack",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 160,
+      "title": "相交链表",
+      "slug": "intersection_lists",
+      "difficulty": "Easy",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "intersection_lists",
+      "leetcode_slug": "intersection-of-two-linked-lists",
+      "cpp_solution_key": "intersection_lists",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 169,
+      "title": "多数元素",
+      "slug": "majority_element",
+      "difficulty": "Easy",
+      "category": "divide_and_conquer",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "divide_and_conquer"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "majority_element",
+      "leetcode_slug": "majority-element",
+      "cpp_solution_key": "majority_element",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 198,
+      "title": "打家劫舍",
+      "slug": "house_robber",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "house_robber",
+      "leetcode_slug": "house-robber",
+      "cpp_solution_key": "house_robber",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 200,
+      "title": "岛屿数量",
+      "slug": "number_of_islands",
+      "difficulty": "Medium",
+      "category": "graph_dfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "graph_dfs"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "number_of_islands",
+      "leetcode_slug": "number-of-islands",
+      "cpp_solution_key": "number_of_islands",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 206,
+      "title": "反转链表",
+      "slug": "reverse_list",
+      "difficulty": "Easy",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "reverse_list",
+      "leetcode_slug": "reverse-linked-list",
+      "cpp_solution_key": "reverse_list",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 207,
+      "title": "课程表",
+      "slug": "course_schedule",
+      "difficulty": "Medium",
+      "category": "graph_topological_sort",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "graph_topological_sort"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "course_schedule",
+      "leetcode_slug": "course-schedule",
+      "cpp_solution_key": "course_schedule",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 208,
+      "title": "实现 Trie (前缀树)",
+      "slug": "trie",
+      "difficulty": "Medium",
+      "category": "trie",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "trie"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "trie",
+      "leetcode_slug": "implement-trie-prefix-tree",
+      "cpp_solution_key": "trie",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 215,
+      "title": "数组中的第K个最大元素",
+      "slug": "kth_largest",
+      "difficulty": "Medium",
+      "category": "heap",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "heap"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "kth_largest",
+      "leetcode_slug": "kth-largest-element-in-an-array",
+      "cpp_solution_key": "kth_largest",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 221,
+      "title": "最大正方形",
+      "slug": "maximal_square",
+      "difficulty": "Medium",
+      "category": "matrix_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "matrix_dynamic_programming"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "maximal_square",
+      "leetcode_slug": "maximal-square",
+      "cpp_solution_key": "maximal_square",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 226,
+      "title": "翻转二叉树",
+      "slug": "invert_tree",
+      "difficulty": "Easy",
+      "category": "tree_dfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dfs"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "invert_tree",
+      "leetcode_slug": "invert-binary-tree",
+      "cpp_solution_key": "invert_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 234,
+      "title": "回文链表",
+      "slug": "palindrome_list",
+      "difficulty": "Easy",
+      "category": "linked_list",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "linked_list"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "palindrome_list",
+      "leetcode_slug": "palindrome-linked-list",
+      "cpp_solution_key": "palindrome_list",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 236,
+      "title": "二叉树的最近公共祖先",
+      "slug": "lowest_common_ancestor",
+      "difficulty": "Medium",
+      "category": "tree_lca",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_lca"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "lowest_common_ancestor",
+      "leetcode_slug": "lowest-common-ancestor-of-a-binary-tree",
+      "cpp_solution_key": "lowest_common_ancestor",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 238,
+      "title": "除了自身以外数组的乘积",
+      "slug": "product_except_self",
+      "difficulty": "Medium",
+      "category": "prefix_product",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "prefix_product"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "product_except_self",
+      "leetcode_slug": "product-of-array-except-self",
+      "cpp_solution_key": "product_except_self",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 239,
+      "title": "滑动窗口最大值",
+      "slug": "sliding_window_max",
+      "difficulty": "Hard",
+      "category": "monotonic_deque",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "monotonic_deque"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "sliding_window_max",
+      "leetcode_slug": "sliding-window-maximum",
+      "cpp_solution_key": "sliding_window_max",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 240,
+      "title": "搜索二维矩阵 II",
+      "slug": "search_matrix_ii",
+      "difficulty": "Medium",
+      "category": "matrix_binary_search",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "matrix_binary_search"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "search_matrix_ii",
+      "leetcode_slug": "search-a-2d-matrix-ii",
+      "cpp_solution_key": "search_matrix_ii",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 253,
+      "title": "会议室 II",
+      "slug": "meeting_rooms_ii",
+      "leetcode_slug": "meeting-rooms-ii",
+      "difficulty": "Medium",
+      "category": "heap_sweep_line",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "heap_sweep_line"
+      ],
+      "weight": 3,
+      "focus": "??????????????????????????????????????",
+      "solution_key": "meeting_rooms_ii",
+      "cpp_solution_key": "meeting_rooms_ii",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 279,
+      "title": "完全平方数",
+      "slug": "perfect_squares",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "perfect_squares",
+      "leetcode_slug": "perfect-squares",
+      "cpp_solution_key": "perfect_squares",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 283,
+      "title": "移动零",
+      "slug": "move_zeroes",
+      "difficulty": "Easy",
+      "category": "two_pointers",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "two_pointers"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "move_zeroes",
+      "leetcode_slug": "move-zeroes",
+      "cpp_solution_key": "move_zeroes",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 287,
+      "title": "寻找重复数",
+      "slug": "find_duplicate",
+      "difficulty": "Medium",
+      "category": "cycle_detection",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "cycle_detection"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "find_duplicate",
+      "leetcode_slug": "find-the-duplicate-number",
+      "cpp_solution_key": "find_duplicate",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 297,
+      "title": "二叉树的序列化与反序列化",
+      "slug": "serialize_tree",
+      "difficulty": "Hard",
+      "category": "tree_serialization",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_serialization"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "serialize_tree",
+      "leetcode_slug": "serialize-and-deserialize-binary-tree",
+      "cpp_solution_key": "serialize_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 300,
+      "title": "最长递增子序列",
+      "slug": "lis",
+      "difficulty": "Medium",
+      "category": "dynamic_programming_binary_search",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming_binary_search"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "lis",
+      "leetcode_slug": "longest-increasing-subsequence",
+      "cpp_solution_key": "lis",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 301,
+      "title": "删除无效的括号",
+      "slug": "remove_invalid_parentheses",
+      "difficulty": "Hard",
+      "category": "bfs_backtracking",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "bfs_backtracking"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "remove_invalid_parentheses",
+      "leetcode_slug": "remove-invalid-parentheses",
+      "cpp_solution_key": "remove_invalid_parentheses",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 309,
+      "title": "买卖股票的最佳时机含冷冻期",
+      "slug": "stock_with_cooldown",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "stock_with_cooldown",
+      "leetcode_slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "cpp_solution_key": "stock_with_cooldown",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 312,
+      "title": "戳气球",
+      "slug": "burst_balloons",
+      "difficulty": "Hard",
+      "category": "interval_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "interval_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "burst_balloons",
+      "leetcode_slug": "burst-balloons",
+      "cpp_solution_key": "burst_balloons",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 322,
+      "title": "零钱兑换",
+      "slug": "coin_change",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "coin_change",
+      "leetcode_slug": "coin-change",
+      "cpp_solution_key": "coin_change",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 337,
+      "title": "打家劫舍 III",
+      "slug": "house_robber_tree",
+      "difficulty": "Medium",
+      "category": "tree_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "house_robber_tree",
+      "leetcode_slug": "house-robber-iii",
+      "cpp_solution_key": "house_robber_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 338,
+      "title": "比特位计数",
+      "slug": "counting_bits",
+      "difficulty": "Easy",
+      "category": "bit_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "bit_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "counting_bits",
+      "leetcode_slug": "counting-bits",
+      "cpp_solution_key": "counting_bits",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 347,
+      "title": "前 K 个高频元素",
+      "slug": "top_k_frequent",
+      "difficulty": "Medium",
+      "category": "heap_bucket",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "heap_bucket"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "top_k_frequent",
+      "leetcode_slug": "top-k-frequent-elements",
+      "cpp_solution_key": "top_k_frequent",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 394,
+      "title": "字符串解码",
+      "slug": "decode_string",
+      "difficulty": "Medium",
+      "category": "stack",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "stack"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "decode_string",
+      "leetcode_slug": "decode-string",
+      "cpp_solution_key": "decode_string",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 399,
+      "title": "除法求值",
+      "slug": "evaluate_division",
+      "difficulty": "Medium",
+      "category": "graph_dfs",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "graph_dfs"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "evaluate_division",
+      "leetcode_slug": "evaluate-division",
+      "cpp_solution_key": "evaluate_division",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 406,
+      "title": "根据身高重建队列",
+      "slug": "queue_reconstruction",
+      "difficulty": "Medium",
+      "category": "greedy_sort",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "greedy_sort"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "queue_reconstruction",
+      "leetcode_slug": "queue-reconstruction-by-height",
+      "cpp_solution_key": "queue_reconstruction",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 416,
+      "title": "分割等和子集",
+      "slug": "partition_equal_subset",
+      "difficulty": "Medium",
+      "category": "knapsack_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "knapsack_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "partition_equal_subset",
+      "leetcode_slug": "partition-equal-subset-sum",
+      "cpp_solution_key": "partition_equal_subset",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 437,
+      "title": "路径总和 III",
+      "slug": "path_sum_iii",
+      "difficulty": "Medium",
+      "category": "tree_prefix_sum",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_prefix_sum"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "path_sum_iii",
+      "leetcode_slug": "path-sum-iii",
+      "cpp_solution_key": "path_sum_iii",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 438,
+      "title": "找到字符串中所有字母异位词",
+      "slug": "find_anagrams",
+      "difficulty": "Medium",
+      "category": "sliding_window",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "sliding_window"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "find_anagrams",
+      "leetcode_slug": "find-all-anagrams-in-a-string",
+      "cpp_solution_key": "find_anagrams",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 448,
+      "title": "找到所有数组中消失的数字",
+      "slug": "disappeared_numbers",
+      "difficulty": "Easy",
+      "category": "array_in_place",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "array_in_place"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "disappeared_numbers",
+      "leetcode_slug": "find-all-numbers-disappeared-in-an-array",
+      "cpp_solution_key": "disappeared_numbers",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 461,
+      "title": "汉明距离",
+      "slug": "hamming_distance",
+      "difficulty": "Easy",
+      "category": "bit_manipulation",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "bit_manipulation"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "hamming_distance",
+      "leetcode_slug": "hamming-distance",
+      "cpp_solution_key": "hamming_distance",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 494,
+      "title": "目标和",
+      "slug": "target_sum",
+      "difficulty": "Medium",
+      "category": "dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "target_sum",
+      "leetcode_slug": "target-sum",
+      "cpp_solution_key": "target_sum",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 538,
+      "title": "把二叉搜索树转换为累加树",
+      "slug": "convert_bst",
+      "difficulty": "Medium",
+      "category": "tree_bst",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_bst"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "convert_bst",
+      "leetcode_slug": "convert-bst-to-greater-tree",
+      "cpp_solution_key": "convert_bst",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 543,
+      "title": "二叉树的直径",
+      "slug": "diameter_tree",
+      "difficulty": "Easy",
+      "category": "tree_dynamic_programming",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_dynamic_programming"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "diameter_tree",
+      "leetcode_slug": "diameter-of-binary-tree",
+      "cpp_solution_key": "diameter_tree",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 560,
+      "title": "和为 K 的子数组",
+      "slug": "subarray_sum_k",
+      "difficulty": "Medium",
+      "category": "prefix_sum",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "prefix_sum"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "subarray_sum_k",
+      "leetcode_slug": "subarray-sum-equals-k",
+      "cpp_solution_key": "subarray_sum_k",
+      "python_covered": true,
+      "cpp_covered": true
+    },
+    {
+      "id": 581,
+      "title": "最短无序连续子数组",
+      "slug": "shortest_unsorted_subarray",
+      "difficulty": "Medium",
+      "category": "array_sort",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "array_sort"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "shortest_unsorted_subarray",
+      "leetcode_slug": "shortest-unsorted-continuous-subarray",
+      "cpp_solution_key": "shortest_unsorted_subarray",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 617,
+      "title": "合并二叉树",
+      "slug": "merge_trees",
+      "difficulty": "Easy",
+      "category": "tree_traversal",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "tree_traversal"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "merge_trees",
+      "leetcode_slug": "merge-two-binary-trees",
+      "cpp_solution_key": "merge_trees",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 621,
+      "title": "任务调度器",
+      "slug": "task_scheduler",
+      "difficulty": "Medium",
+      "category": "greedy_heap",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "greedy_heap"
+      ],
+      "weight": 3,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "task_scheduler",
+      "leetcode_slug": "task-scheduler",
+      "cpp_solution_key": "task_scheduler",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 647,
+      "title": "回文子串",
+      "slug": "palindromic_substrings",
+      "difficulty": "Medium",
+      "category": "string_center_expand",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "string_center_expand"
+      ],
+      "weight": 2,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "palindromic_substrings",
+      "leetcode_slug": "palindromic-substrings",
+      "cpp_solution_key": "palindromic_substrings",
+      "python_covered": true,
+      "cpp_covered": false
+    },
+    {
+      "id": 739,
+      "title": "每日温度",
+      "slug": "daily_temperatures",
+      "difficulty": "Medium",
+      "category": "monotonic_stack",
+      "tags": [
+        "leetcode",
+        "hot100",
+        "monotonic_stack"
+      ],
+      "weight": 5,
+      "focus": "说明核心不变量、复杂度、边界条件和一个常见错误。",
+      "solution_key": "daily_temperatures",
+      "leetcode_slug": "daily-temperatures",
+      "cpp_solution_key": "daily_temperatures",
+      "python_covered": true,
+      "cpp_covered": true
+    }
+  ]
+}
