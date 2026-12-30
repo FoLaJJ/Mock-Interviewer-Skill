@@ -1,96 +1,171 @@
 # Mock Interviewer Skill
 
-## 中文
-
 **把简历上的一句话，练到经得起下一问。**
 
-这是一个面向 AI、机器学习和软件工程岗位的简历驱动模拟面试 Skill。你可以粘贴简历、项目经历、岗位描述，或者直接说想练的技能；面试官会根据你的材料生成问题、连续追问，并在结束后按证据复盘。
+面向 AI、机器学习、算法和软件工程岗位的高压模拟面试 Skill。它会根据你的简历、项目经历、目标岗位和回答表现提问，持续追问证据、个人贡献、技术细节和工程边界。
 
 ![Mock Interviewer 技能流程图](mock-interviewer-workflow.optimized.png)
 
+## 中文
+
 ### 安装
 
-把下面这句话直接发给支持技能安装的 Agent：
+把下面这句话直接发给支持 Skill 的 Agent：
 
-> 请从 https://github.com/FoLaJJ/Mock-Interviewer-Skill 安装 mock-interviewer 技能。
+> 请从 https://github.com/FoLaJJ/Mock-Interviewer-Skill 安装 Mock Interviewer Skill。
+
+### 两种输入方式
+
+**方式 A：提供简历文件**
+
+你可以提供 PDF、TXT、Markdown 简历的文件路径，或者直接上传文件内容。面试官会先阅读材料，再根据你的经历开始提问。
+
+**方式 B：直接粘贴信息**
+
+你也可以直接粘贴个人背景、教育经历、项目经历、实习经历、技能栈、岗位描述或想练习的主题，不需要先整理成完整简历。
+
+两种方式都支持直接指定目标岗位、面试语言、练习方式、面试时长和重点主题。没有简历时，也可以直接说“练一道 Self-Attention 口述题”或“考我 RAG 系统设计”。
+
+### 面试语言
+
+默认使用你最近一条消息的语言。你可以直接说“用中文面试”“用英文面试”或“English interviewer”。面试过程中也可以切换语言，当前阶段、已问问题、回答证据和评分记录都会保留。
 
 ### 五种练习方式
 
-| 方式 | 适合做什么 |
+| 练习方式 | 适合场景 |
 | --- | --- |
-| **简历体检** | 找出 3–5 条最容易被追问的陈述，准备证据和回答边界。 |
-| **问题清单** | 按项目、技能或岗位生成定制问题，不提前给答案。 |
-| **答题训练** | 一次问一题，回答后反馈，重答后再看参考示例。 |
-| **参考答案包** | 查看回答大纲或完整参考回答，理解假设、权衡和边界。 |
-| **实战模拟** | 每轮一个问题，根据回答动态追问，最后完整复盘。 |
+| **简历体检** | 找出最容易被追问的经历，指出需要准备的证据、边界和高信号问题。 |
+| **问题清单** | 围绕项目、技能、岗位或指定主题生成定制问题，不主动展开答案。 |
+| **答题训练** | 一次回答一道题，得到具体反馈，重答后再查看参考思路。 |
+| **参考答案包** | 查看回答大纲或完整参考答案，理解假设、推理、权衡和常见错误。 |
+| **真实模拟面试** | 面试官每轮只问一个问题，根据回答质量动态追问，最后进行复盘。 |
 
-面试可以选择约 10 分钟冲刺、约 30 分钟面试或完整流程。你可以随时要求提示、跳题、暂停、切换语言或提前复盘。
+### 四种输出格式
 
-### 题库
+| 输出格式 | 你会看到什么 |
+| --- | --- |
+| **仅列问题** | 只给面试问题，适合自己独立作答。 |
+| **问题 + 回答大纲** | 每道题附核心要点，不直接展开完整答案。 |
+| **问题 + 完整参考回答** | 给出结构化参考回答、边界、权衡和面试官关注点。 |
+| **模拟真实面试** | 面试官逐轮提问，等待你的回答后再继续。 |
 
-题库位于 `question-bank/`，统一收纳在一个 JSON 主文件中，并提供轻量检索脚本：
+练习方式决定你要怎样训练，输出格式决定答案展示到什么程度。你可以直接用自然语言表达需求，不需要先选择编号。
 
-- **LeetCode Hot 100**：100 道题。
-- **AI 改编题**：15 道，把算法放进 RAG、Agent、推理服务、评测和生产故障约束中。
-- **机器学习与深度学习题**：27 道，覆盖 KMeans、KNN、线性回归、AUC、稳定 Sigmoid、Softmax、Self-Attention、多头注意力、LayerNorm、Adam、RoPE、KV Cache 等。
-- **方向关键词与评分规则**：帮助模型根据简历方向提问，并在结束时给出分维度评分。
+### 面试会怎样进行
 
-题目、权重、方向标签、口述参考答案和 Python/C++ 参考答案都放在 `question-bank/question_bank.json` 中。模型结合简历、岗位和当前会话已覆盖主题抽题；`query_question.py` 只用于缩小上下文范围，不替代模型判断。Python/C++ 内容只是参考答案附件，面试默认口述，不要求运行、编译或提交代码。
+面试官会先理解你的材料和目标岗位；如果缺少关键背景，只会补问必要信息。之后会优先从你的真实经历出发，追问：
 
-检索示例：
+- 你本人具体负责了什么，和团队其他人的边界在哪里；
+- 指标的基线、测量方法、实验条件和线上验证；
+- 技术方案为什么这样选，替代方案为什么没有采用；
+- 系统、模型或算法在异常输入、流量变化和资源受限时如何工作；
+- 你是否能区分事实、假设和暂时不知道的部分。
 
-`python question-bank/query_question.py "Self-Attention"`
+默认以口述和思路表达为主，不要求现场编译、运行或提交代码。只有你明确要求实现，或者面试形式确实需要时，才进入代码细节。
 
-`python question-bank/query_question.py --id 1`
+你可以随时说“给我一个提示”“跳过这题”“换一个方向”“降低追问强度”“切换英文”“暂停”或“提前复盘”。
 
-`python question-bank/query_question.py --type machine_learning --tag attention`
+### 覆盖的练习内容
 
-### 现在就试
-
-- “给我做一次中文简历体检，找出最容易被追问的 5 条经历。”
-- “用英文面我一轮推理工程师，重点问 batching 和 KV Cache。”
-- “做答题训练，每次问我一道 Self-Attention 口述题，听完再让我重答。”
-- “从我的 RAG 项目开始，给我一套 AI 改编题，只出问题不要答案。”
+- **LeetCode Hot 100**：数据结构、算法、不变量、复杂度和边界分析。
+- **机器学习与深度学习**：KMeans、KNN、线性回归、AUC、稳定 Sigmoid、Softmax、Self-Attention、多头注意力、LayerNorm、Adam、RoPE、KV Cache 等。
+- **AI 工程改编题**：RAG、Agent、工具调用、推理服务、动态批处理、评测、限流、缓存和生产故障。
+- **简历驱动追问**：项目深挖、春秋笔法识别、交叉面问题、系统设计和工程判断。
 
 ### 面试结束会得到什么
 
-复盘会评价技术正确性与原理、推理结构与表达、复杂度与边界意识、个人贡献与证据、方案权衡、工程判断、诚实性与学习能力，并给出总分、覆盖率、置信度、最强信号、最大风险和下一步训练题。未覆盖的维度会明确标记，不会因没有写代码而扣分。
+复盘会给出每个已覆盖维度的分数、具体证据、覆盖率和置信度，并指出最强信号、最大风险和下一步训练建议。主要维度包括：技术正确性与原理、推理结构与表达、复杂度与边界意识、个人贡献与证据、方案权衡、工程判断、诚实性与学习能力。
+
+没有被考察的维度会标记为“未覆盖”，不会被猜测成零分。口述题不会因为没有写代码而扣分。
+
+### 现在就可以开始
+
+- “我上传了简历，先做一次中文简历体检，找出最容易被追问的 5 条经历。”
+- “下面是我的项目经历，请生成一套问题清单，只列问题，不要答案。”
+- “用英文面试我，目标是推理工程师，进行 30 分钟真实模拟。”
+- “做答题训练，一次问我一道 Self-Attention 口述题，听完后指出缺口并让我重答。”
+- “我没有简历，直接考我一道 KMeans 题，先只问问题。”
 
 ## English
 
 **Practice the follow-up your resume could invite.**
 
-Mock Interviewer is a resume-led interview Skill for AI, machine learning, and software engineering roles. Paste a resume, project, job description, or skill target. The interviewer derives high-signal questions from your material, follows up on evidence, and gives an evidence-based debrief.
+Mock Interviewer is a high-pressure interview Skill for AI, machine learning, algorithms, and software engineering roles. It uses your resume, project history, target role, and answers to ask focused questions about evidence, ownership, technical depth, trade-offs, and engineering boundaries.
 
 ### Installation
 
-Send this message to an agent that can install skills:
+Send this message to an Agent that supports Skills:
 
-> Please install the mock-interviewer skill from https://github.com/FoLaJJ/Mock-Interviewer-Skill.
+> Please install the Mock Interviewer Skill from https://github.com/FoLaJJ/Mock-Interviewer-Skill.
+
+### Two ways to provide input
+
+**Option A: Provide a resume file**
+
+Provide a PDF, TXT, or Markdown resume path, or upload the file content. The interviewer reads it first and then starts from your actual experience.
+
+**Option B: Paste the information directly**
+
+Paste your background, education, projects, internships, skills, job description, or a topic you want to practice. You do not need to prepare a complete resume first.
+
+Both options support a target role, interview language, practice mode, duration, and focus topic. You can also start without a resume by saying, “Ask me an oral Self-Attention question” or “Interview me on RAG system design.”
+
+### Interview language
+
+The default language follows your latest message. Say “用中文面试”, “用英文面试”, or “English interviewer” to choose explicitly. You can switch languages during the same interview without losing the current phase, questions, evidence, or scoring record.
 
 ### Five practice modes
 
-| Mode | Use it for |
+| Practice mode | Best for |
 | --- | --- |
-| **Resume review** | Find 3–5 resume claims likely to draw scrutiny and prepare the evidence. |
-| **Question set** | Generate tailored questions by project, skill, or role without answers. |
-| **Answer coaching** | Answer one question, receive focused feedback, retry, then see an example. |
-| **Reference answers** | Study outlines or worked answers with assumptions, trade-offs, and boundaries. |
+| **Resume review** | Find the claims most likely to be challenged and prepare evidence, boundaries, and high-signal questions. |
+| **Question set** | Generate tailored questions by project, skill, role, or topic without expanding the answers. |
+| **Answer coaching** | Answer one question, receive focused feedback, retry, and then see the reference approach. |
+| **Reference answer pack** | Study outlines or complete answers with assumptions, reasoning, trade-offs, and common mistakes. |
 | **Live interview** | Take one question per turn with adaptive follow-ups and a final debrief. |
 
-Choose a 10-minute sprint, a 30-minute interview, or a full loop. Ask for a hint, skip, pause, switch languages, or end with a partial debrief at any time.
+### Four output formats
 
-### Question bank
+| Output format | What you receive |
+| --- | --- |
+| **Questions only** | Interview questions for independent practice. |
+| **Questions + outline** | Core answer points without revealing the complete answer. |
+| **Questions + full reference answers** | Structured answers, boundaries, trade-offs, and interviewer focus points. |
+| **Live interview** | One question at a time, with the next turn based on your answer. |
 
-`question-bank/` contains 100 LeetCode Hot 100 questions, 15 AI adaptations, and 27 machine-learning/deep-learning questions. The single JSON bank stores weights, direction tags, oral answer points, and optional Python/C++ references. The model selects questions using the resume, target role, requested topic, and topics already covered in the session.
+The practice mode controls how you train; the output format controls how much answer guidance is shown. You can describe your goal naturally without choosing a number first.
 
-Python and C++ files are reference-answer attachments. They support explanations of interfaces, complexity, edge cases, and alternative implementations. The default interview is oral; compilation and execution are optional.
+### How the interview works
 
-### Try it
+The interviewer first understands your material and target role, asking only for missing context when necessary. It then starts from your actual experience and probes:
 
-- “Review my resume in English and identify the five claims most likely to be challenged.”
-- “Interview me in English for an inference engineering role. Focus on batching and KV Cache.”
-- “Coach me on Self-Attention one question at a time, then ask me to retry.”
-- “Generate an AI-adapted question set from my RAG project, questions only.”
+- what you personally owned and where the team boundary was;
+- the baseline, measurement method, experimental conditions, and online validation behind a metric;
+- why a design was chosen and what alternatives were rejected;
+- how a model, system, or algorithm behaves under bad inputs, changing traffic, and resource limits;
+- whether you can separate facts, assumptions, and unknowns.
 
-The debrief covers technical correctness, reasoning, complexity and boundaries, ownership and evidence, trade-offs, engineering judgment, and honesty or learning ability. It reports evidence, coverage, confidence, risks, and next practice steps. Untested dimensions are marked as not assessed, and an oral interview is never penalized for missing code.
+The default interview is oral and reasoning-first. You are not required to compile, run, or submit code. Coding details appear only when you request implementation or the interview format requires them.
+
+You can say “give me a hint”, “skip this question”, “change the topic”, “reduce the follow-up pressure”, “switch to Chinese”, “pause”, or “debrief now” at any time.
+
+### Practice coverage
+
+- **LeetCode Hot 100**: data structures, algorithms, invariants, complexity, and edge cases.
+- **Machine learning and deep learning**: KMeans, KNN, linear regression, AUC, numerically stable Sigmoid, Softmax, Self-Attention, multi-head attention, LayerNorm, Adam, RoPE, and KV Cache.
+- **AI engineering adaptations**: RAG, agents, tool calling, inference services, dynamic batching, evaluation, rate limiting, caching, and production failures.
+- **Resume-driven follow-ups**: project deep dives, inflated wording checks, cross-functional interviews, system design, and engineering judgment.
+
+### What the debrief includes
+
+The debrief gives a score for each assessed dimension, the evidence behind it, coverage, and confidence. It highlights your strongest signal, largest risk, and next practice steps. Dimensions include technical correctness and principles, reasoning and communication, complexity and boundaries, ownership and evidence, trade-offs, engineering judgment, and honesty or learning ability.
+
+Untested dimensions are marked as not assessed rather than guessed as zero. Oral answers are not penalized for missing code.
+
+### Start now
+
+- “I uploaded my resume. Review it in Chinese and identify the five claims most likely to be challenged.”
+- “Here is my project history. Generate a question set, questions only.”
+- “Interview me in English for an inference engineering role in a 30-minute live interview.”
+- “Coach me on Self-Attention one question at a time, point out the gaps, and ask me to retry.”
+- “I do not have a resume. Ask me one KMeans question, questions only for now.”
